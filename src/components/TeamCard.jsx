@@ -4,7 +4,7 @@ function TeamCard({ teamName, players }) {
     return (
         <div className="team">
 
-            <h2>{teamName}</h2>
+            <h2>{teamName} <span>({players.length} players)</span></h2>
 
             {players.map((player, index) => (
 
@@ -13,8 +13,6 @@ function TeamCard({ teamName, players }) {
                 </p>
 
             ))}
-
-            <p>Total: {players.length} players</p>
 
         </div>
     );
