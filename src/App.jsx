@@ -14,7 +14,7 @@ function App() {
         "Taha Mohamed",
         "Wadie Saidi",
         "Ennaqui Ilyass",
-        "ElMzabite Mohamed Taha",
+        "ElMzabite M.Taha",
         "Salah Lamrani",
         "Qayss Ilyass",
         "Adam Bahja",
