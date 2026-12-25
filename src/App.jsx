@@ -18,11 +18,12 @@ function App() {
         "Salah Lamrani",
         "Qayss Ilyass",
         "Adam Bahja",
+        "Rayan Lasfar",
         "Haytam Chafik",
         "Yasser Zouhal",
         "Ziyad",
-        "Hamza",
-        "Rayan Lasfar"
+        "Hamza"
+        
     ]);
 
     const [team1, setTeam1] = useState([]);
