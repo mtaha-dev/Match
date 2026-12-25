@@ -11,18 +11,18 @@ import "./App.css";
 function App() {
 
     const [players, setPlayers] = useState([
-        "Taha",
-        "Wadie",
-        "Nakki",
-        "ElMzabite",
-        "Salah",
-        "Qayss",
-        "Adam",
-        "Haytam",
-        "Yasser",
+        "Taha Mohamed",
+        "Wadie Saidi",
+        "Ennaqui Ilyass",
+        "ElMzabite Mohamed Taha",
+        "Salah Lamrani",
+        "Qayss Ilyass",
+        "Adam Bahja",
+        "Haytam Chafik",
+        "Yasser Zouhal",
         "Ziyad",
         "Hamza",
-        "Rayan"
+        "Rayan Lasfar"
     ]);
 
     const [team1, setTeam1] = useState([]);
